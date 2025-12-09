@@ -1,0 +1,14 @@
+teller.obj
+0. 373.6 0.
+0. 180. 0.
+passable
+-50.  50.
+-50.  50.
+0
+teller
+not_lamp
+0
+1. 1. 1.
+mass       1.
+elasticity .75
+

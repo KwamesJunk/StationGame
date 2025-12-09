@@ -1,0 +1,13 @@
+light.obj
+  0. 0. 0.
+  0. 0. 0.
+passable
+-500.  100.
+-200. 3000.
+6
+Moving_Light
+lamp 255 255 255 .8 10000.
+0
+1. 1. 1.
+mass       0.
+elasticity 1.

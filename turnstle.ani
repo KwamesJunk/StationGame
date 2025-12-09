@@ -1,0 +1,10 @@
+Turnstile
+loop
+1
+ 0  1 250
+ 0
+next
+1
+ 1  0 250
+ 0
+done

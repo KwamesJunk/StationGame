@@ -1,0 +1,8 @@
+22/07/19 13:29:23 Max Polygons: 4943
+25/12/06 18:16:06 Max Polygons: 4943
+25/12/06 18:22:00 Max Polygons: 5072
+25/12/07 13:04:11 Max Polygons: 4943
+25/12/07 13:09:28 Max Polygons: 4943
+25/12/07 13:48:44 Max Polygons: 4943
+25/12/07 18:11:38 Max Polygons: 5072
+25/12/07 18:15:19 Max Polygons: 5072

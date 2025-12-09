@@ -1,0 +1,15 @@
+light.obj
+  0. 0. 0.
+  0. 0. 0.
+passable
+-500.  100.
+-200. 3000.
+5
+Light
+lamp 255 255 255 1. 5000.
+2
+lightoff.ani
+light_on.ani
+1. 1. 1.
+mass       0.
+elasticity .75

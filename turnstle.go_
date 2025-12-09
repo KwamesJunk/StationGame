@@ -1,0 +1,14 @@
+turnstle.obj
+0. 300. 0.
+0.   0.  0.
+passable
+ -30.  540.
+-270.  270.
+3
+turnstile
+not_lamp
+1
+turnstle.ani
+1. 1. 1.
+mass       1.
+elasticity .75

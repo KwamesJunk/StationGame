@@ -1,0 +1,14 @@
+Kwame
+GVertexColours
+#Number of meshes
+1
+#Number of vertices
+4
+  0   0   0
+  0 330   0
+660 330   0
+660   0   0
+TEXTURE
+2
+4 0 1 2 3    metal.bmp  0 64  0 0  64 0  64 64
+4 3 2 1 0    metal.bmp  0 64  0 0  64 0  64 64

@@ -1,0 +1,83 @@
+filename     teller.go_
+num_avatars  10
+x_scale      0.0 2.0  20
+y_scale      0.0 2.0  20
+z_scale      0.0 2.0  20
+start_area   2  -5000. -2000.    0.    0. -2000.     0. 
+                 2000.  5000. 1000. 1000.  8000. 10000.
+next
+filename     guard.go_
+x_scale      0.5 1.0   5
+y_scale      0.5 1.0   5
+z_scale      0.5 1.0   5
+start_area   1  -5000. 5000. -400. 2000. -2000. 10000.
+num_avatars  10
+next
+filename     croak.go_
+start_area_seq 3   -4600. -400.  2000.
+		   -4600. -400.  2800.
+		   -4600. -400.  3600.
+num_avatars 3
+next
+filename     turnstle.go_
+start_area_seq 3   -330.  -400.   550.
+                   2870.  -400.   550.
+                  -3500.  -400.   550.
+num_avatars 3
+next
+filename       escltr.go_
+start_area_seq 1   2000.  -400.  7000.
+stats          1  0
+num_avatars    1
+next
+filename       escltr.go_
+start_area_seq 1   1000.  -400.  7000.
+stats          1  1
+num_avatars    1
+next
+filename       light.go_
+start_area_seq 3  -3500.  1700.  -500.
+                  -3500.  1200.  8500.
+                   3500.  1300.  8500.
+num_avatars    3
+next
+filename       redlight.go_
+start_area_seq 1   3500.  1500.  -500.
+num_avatars    1
+next
+filename       escltr2.go_
+start_area_seq 1  -2000.  -400.  7000.
+stats          1  0
+num_avatars    1
+next
+filename       escltr2.go_
+start_area_seq 1  -1000.  -400.  7000.
+stats          1  1
+num_avatars    1
+next
+filename       movlight.go_
+start_area_seq 1      0.  1195.  5000.
+num_avatars    1
+next
+filename       guard.go_
+start_area_seq 1  -3500.   -400.  6000.
+num_avatars    1
+x_scale        1.5 1.5 1
+y_scale         .5  .5 1
+z_scale         1.  1. 1
+next
+filename       guard.go_
+start_area_seq 1   3500.   -400.  4500.
+num_avatars    1
+x_scale        1. 1. 1
+y_scale        1. 1. 1
+z_scale        1. 1. 1
+next
+filename       teller.go_
+start_area_seq 1      0.   -400.  3400.
+num_avatars    1
+next
+filename       booth.go_
+start_area_seq 1   4500.    -400.   200.
+num_avatars    1
+done

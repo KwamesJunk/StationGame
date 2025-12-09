@@ -1,0 +1,15 @@
+escltr02.obj
+  0. -1700. 3000.
+  0.   90. 0.
+passable
+-500.  100.
+-200. 3000.
+4
+Escalator
+not_lamp
+2
+esc_down.ani
+esc_up.ani
+1. 1. 1.
+mass       1.
+elasticity .75

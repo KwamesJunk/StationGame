@@ -1,0 +1,14 @@
+guard.obj
+0.  373.6  0.
+0. 90.  0.
+passable
+-50.  50.
+-50.  50.
+0
+guard
+not_lamp
+1
+grd_run.ani
+1. 1. 1.
+mass       1.
+elasticity .75
